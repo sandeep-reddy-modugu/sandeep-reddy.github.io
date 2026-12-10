@@ -7,7 +7,7 @@ export function normalizeBasePath(value = ""): string {
   return path;
 }
 
-export function siteOrigin(value = "https://7997275647.github.io"): string {
+export function siteOrigin(value = "https://sandeep-reddy-modugu.github.io"): string {
   const url = new URL(value);
   if (!["http:", "https:"].includes(url.protocol) || url.pathname !== "/" || url.search || url.hash || url.username || url.password) {
     throw new Error("NEXT_PUBLIC_SITE_URL must be an HTTP(S) origin without a path, credentials, query or fragment.");

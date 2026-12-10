@@ -1,7 +1,7 @@
 import { z } from "zod";
 import { caseStudies, type CaseStudy, type ProjectCategory } from "@/data/portfolio";
 
-export const githubUser = "7997275647";
+export const githubUser = "sandeep-reddy-modugu";
 const githubUrl = z.url().refine((value) => {
   const url = new URL(value);
   return url.protocol === "https:" && url.hostname === "github.com" && !url.username && !url.password;
