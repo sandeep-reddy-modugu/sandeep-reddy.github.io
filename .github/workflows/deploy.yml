@@ -38,7 +38,7 @@ jobs:
       - name: Build GitHub Pages export
         run: npm run build:offline
         env:
-          NEXT_PUBLIC_SITE_URL: https://7997275647.github.io
+          NEXT_PUBLIC_SITE_URL: https://sandeep-reddy-modugu.github.io
           NEXT_PUBLIC_BASE_PATH: /sandeep-reddy.github.io
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e

@@ -25,12 +25,12 @@ The ten-second story:
 | --- | --- | --- |
 | Supplied CV, `SandeepReddyModugu_CV.pdf` | Career, degrees, metrics, skills, languages, work authorization | Primary career source; street address and phone not republished. Original CV is not placed in the public bundle. |
 | [LinkedIn](https://www.linkedin.com/in/sandeep-reddy-modugu-5278a3163/) | Verified user-supplied social destination | HTTP 999 blocks automated access. No content, recommendations or credentials inferred from it. |
-| [GitHub profile](https://github.com/7997275647) and REST API | Public repository metadata, profile README, public activity | Snapshot at build time; forks distinguished; event feed is not a total contribution count. |
-| [Existing portfolio](https://7997275647.github.io/Personal-Portfolio/) and original local HTML | Existing narrative, contact, imagery, project selection | Superseded by CV where dates or claims conflict. |
-| [Qt dashboard README](https://github.com/7997275647/CrossPlatform_IoT_Dashboard) | 1,024-sample buffers, payload formats, charts, CSV export, simulator | Personal project; no customer or deployment metrics. |
-| [Bootloader README](https://github.com/7997275647/SecureBoot-STM32) | CRC32 check before CMD_GO, UART, checksum script | README overstates malicious-tampering protection. Portfolio explicitly describes integrity detection, not authentication. |
-| [C++ patterns README](https://github.com/7997275647/Cpp_DesignPatterns_and_Basics) | Five patterns, CMake, Doxygen/Sphinx | CI tools also supported by CV; no claim of commercial C++ framework ownership. |
-| [Gateway README](https://github.com/7997275647/Industrial-IoT-Gateway) | Board bring-up and working Qt MQTT subscriber | MCU networking, publishing, sensor acquisition, TLS and watchdog recovery are roadmap items. |
+| [GitHub profile](https://github.com/sandeep-reddy-modugu) and REST API | Public repository metadata, profile README, public activity | Snapshot at build time; forks distinguished; event feed is not a total contribution count. |
+| [Existing portfolio](https://sandeep-reddy-modugu.github.io/Personal-Portfolio/) and original local HTML | Existing narrative, contact, imagery, project selection | Superseded by CV where dates or claims conflict. |
+| [Qt dashboard README](https://github.com/sandeep-reddy-modugu/CrossPlatform_IoT_Dashboard) | 1,024-sample buffers, payload formats, charts, CSV export, simulator | Personal project; no customer or deployment metrics. |
+| [Bootloader README](https://github.com/sandeep-reddy-modugu/SecureBoot-STM32) | CRC32 check before CMD_GO, UART, checksum script | README overstates malicious-tampering protection. Portfolio explicitly describes integrity detection, not authentication. |
+| [C++ patterns README](https://github.com/sandeep-reddy-modugu/Cpp_DesignPatterns_and_Basics) | Five patterns, CMake, Doxygen/Sphinx | CI tools also supported by CV; no claim of commercial C++ framework ownership. |
+| [Gateway README](https://github.com/sandeep-reddy-modugu/Industrial-IoT-Gateway) | Board bring-up and working Qt MQTT subscriber | MCU networking, publishing, sensor acquisition, TLS and watchdog recovery are roadmap items. |
 
 ### Reconciled career timeline
 

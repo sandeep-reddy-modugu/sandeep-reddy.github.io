@@ -31,7 +31,7 @@ test("filters repositories and opens an accessible, truthful case study", async 
   const dialog = page.getByRole("dialog");
   await expect(dialog).toBeVisible();
   await expect(dialog).toContainText("It does not authenticate firmware");
-  await expect(dialog.getByRole("link", { name: /Explore the source/ })).toHaveAttribute("href", "https://github.com/7997275647/SecureBoot-STM32");
+  await expect(dialog.getByRole("link", { name: /Explore the source/ })).toHaveAttribute("href", "https://github.com/sandeep-reddy-modugu/SecureBoot-STM32");
   await page.keyboard.press("Escape");
   await expect(dialog).not.toBeVisible();
   await expect(trigger).toBeFocused();
@@ -73,7 +73,7 @@ test("has no horizontal overflow at mobile, tablet and desktop widths", async ({
 test("lists additional repositories directly from the GitHub snapshot", async ({ page }) => {
   await page.locator(".repository-explorer summary").click();
   await expect(page.locator(".repository-grid")).toBeVisible();
-  await expect(page.locator(".repository-link").first()).toHaveAttribute("href", /^https:\/\/github.com\/7997275647\//);
+  await expect(page.locator(".repository-link").first()).toHaveAttribute("href", /^https:\/\/github.com\/sandeep-reddy-modugu\//);
   expect(await page.locator(".repository-link").count()).toBeGreaterThan(4);
 });
 

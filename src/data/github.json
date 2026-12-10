@@ -1,7 +1,7 @@
 {
   "fetchedAt": "2026-10-25T22:13:25.743Z",
   "profile": {
-    "login": "7997275647",
+    "login": "sandeep-reddy-modugu",
     "public_repos": 31,
     "followers": 0,
     "created_at": "2022-04-25T11:42:38Z"
@@ -10,7 +10,7 @@
     {
       "name": "Personal-Portfolio",
       "description": "Personal Portfolio",
-      "html_url": "https://github.com/7997275647/Personal-Portfolio",
+      "html_url": "https://github.com/sandeep-reddy-modugu/Personal-Portfolio",
       "language": "HTML",
       "stargazers_count": 0,
       "forks_count": 0,
@@ -20,9 +20,9 @@
       "topics": []
     },
     {
-      "name": "7997275647",
+      "name": "sandeep-reddy-modugu",
       "description": null,
-      "html_url": "https://github.com/7997275647/7997275647",
+      "html_url": "https://github.com/sandeep-reddy-modugu/sandeep-reddy-modugu",
       "language": null,
       "stargazers_count": 0,
       "forks_count": 0,
@@ -34,7 +34,7 @@
     {
       "name": "Cpp_DesignPatterns_and_Basics",
       "description": null,
-      "html_url": "https://github.com/7997275647/Cpp_DesignPatterns_and_Basics",
+      "html_url": "https://github.com/sandeep-reddy-modugu/Cpp_DesignPatterns_and_Basics",
       "language": "C++",
       "stargazers_count": 2,
       "forks_count": 0,
@@ -46,7 +46,7 @@
     {
       "name": "IoT_Node",
       "description": null,
-      "html_url": "https://github.com/7997275647/IoT_Node",
+      "html_url": "https://github.com/sandeep-reddy-modugu/IoT_Node",
       "language": "HTML",
       "stargazers_count": 0,
       "forks_count": 0,
@@ -58,7 +58,7 @@
     {
       "name": "Industrial-IoT-Gateway",
       "description": "A high-performance IIoT Edge Gateway on STM32F767ZI featuring FreeRTOS, LwIP, and MbedTLS with a focus on system dependability and secure cloud telemetry.",
-      "html_url": "https://github.com/7997275647/Industrial-IoT-Gateway",
+      "html_url": "https://github.com/sandeep-reddy-modugu/Industrial-IoT-Gateway",
       "language": "C",
       "stargazers_count": 1,
       "forks_count": 1,
@@ -70,7 +70,7 @@
     {
       "name": "CrossPlatform_IoT_Dashboard",
       "description": null,
-      "html_url": "https://github.com/7997275647/CrossPlatform_IoT_Dashboard",
+      "html_url": "https://github.com/sandeep-reddy-modugu/CrossPlatform_IoT_Dashboard",
       "language": "C++",
       "stargazers_count": 0,
       "forks_count": 0,
@@ -82,7 +82,7 @@
     {
       "name": "MQTT_Project",
       "description": null,
-      "html_url": "https://github.com/7997275647/MQTT_Project",
+      "html_url": "https://github.com/sandeep-reddy-modugu/MQTT_Project",
       "language": "C",
       "stargazers_count": 0,
       "forks_count": 0,
@@ -94,7 +94,7 @@
     {
       "name": "Bosch_Internship_Task",
       "description": null,
-      "html_url": "https://github.com/7997275647/Bosch_Internship_Task",
+      "html_url": "https://github.com/sandeep-reddy-modugu/Bosch_Internship_Task",
       "language": "Shell",
       "stargazers_count": 0,
       "forks_count": 0,
@@ -106,7 +106,7 @@
     {
       "name": "Model-Based-Design",
       "description": "Model Based Embedded System Design",
-      "html_url": "https://github.com/7997275647/Model-Based-Design",
+      "html_url": "https://github.com/sandeep-reddy-modugu/Model-Based-Design",
       "language": "C",
       "stargazers_count": 0,
       "forks_count": 0,
@@ -118,7 +118,7 @@
     {
       "name": "Speed-Control-of-DC-Motor",
       "description": "Speed Control of a DC Motor using Arduino Uno (PWM)",
-      "html_url": "https://github.com/7997275647/Speed-Control-of-DC-Motor",
+      "html_url": "https://github.com/sandeep-reddy-modugu/Speed-Control-of-DC-Motor",
       "language": "C",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -130,7 +130,7 @@
     {
       "name": "Productive-Time-Calculator",
       "description": null,
-      "html_url": "https://github.com/7997275647/Productive-Time-Calculator",
+      "html_url": "https://github.com/sandeep-reddy-modugu/Productive-Time-Calculator",
       "language": "C++",
       "stargazers_count": 0,
       "forks_count": 0,
@@ -142,7 +142,7 @@
     {
       "name": "meta-custom-distro-bbb",
       "description": null,
-      "html_url": "https://github.com/7997275647/meta-custom-distro-bbb",
+      "html_url": "https://github.com/sandeep-reddy-modugu/meta-custom-distro-bbb",
       "language": "BitBake",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -154,7 +154,7 @@
     {
       "name": "EmbeddedC_App",
       "description": null,
-      "html_url": "https://github.com/7997275647/EmbeddedC_App",
+      "html_url": "https://github.com/sandeep-reddy-modugu/EmbeddedC_App",
       "language": "JavaScript",
       "stargazers_count": 0,
       "forks_count": 0,
@@ -166,7 +166,7 @@
     {
       "name": "awesome-llm-apps",
       "description": "Collection of awesome LLM apps with AI Agents and RAG using OpenAI, Anthropic, Gemini and opensource models.",
-      "html_url": "https://github.com/7997275647/awesome-llm-apps",
+      "html_url": "https://github.com/sandeep-reddy-modugu/awesome-llm-apps",
       "language": null,
       "stargazers_count": 0,
       "forks_count": 0,
@@ -178,7 +178,7 @@
     {
       "name": "SecureBoot-STM32",
       "description": null,
-      "html_url": "https://github.com/7997275647/SecureBoot-STM32",
+      "html_url": "https://github.com/sandeep-reddy-modugu/SecureBoot-STM32",
       "language": "C",
       "stargazers_count": 0,
       "forks_count": 0,
@@ -190,7 +190,7 @@
     {
       "name": "OOPs_Cocepts",
       "description": null,
-      "html_url": "https://github.com/7997275647/OOPs_Cocepts",
+      "html_url": "https://github.com/sandeep-reddy-modugu/OOPs_Cocepts",
       "language": "C++",
       "stargazers_count": 0,
       "forks_count": 0,
@@ -202,7 +202,7 @@
     {
       "name": "Linux-Device-Drivers",
       "description": null,
-      "html_url": "https://github.com/7997275647/Linux-Device-Drivers",
+      "html_url": "https://github.com/sandeep-reddy-modugu/Linux-Device-Drivers",
       "language": "C",
       "stargazers_count": 0,
       "forks_count": 0,
@@ -214,7 +214,7 @@
     {
       "name": "Sphinx",
       "description": "This project builds html and pdf versions of the content written in markdown",
-      "html_url": "https://github.com/7997275647/Sphinx",
+      "html_url": "https://github.com/sandeep-reddy-modugu/Sphinx",
       "language": "TeX",
       "stargazers_count": 0,
       "forks_count": 0,
@@ -226,7 +226,7 @@
     {
       "name": "Unity_Framework",
       "description": "Simple unit testing for C",
-      "html_url": "https://github.com/7997275647/Unity_Framework",
+      "html_url": "https://github.com/sandeep-reddy-modugu/Unity_Framework",
       "language": null,
       "stargazers_count": 0,
       "forks_count": 0,
@@ -238,7 +238,7 @@
     {
       "name": "FreeRTOS",
       "description": null,
-      "html_url": "https://github.com/7997275647/FreeRTOS",
+      "html_url": "https://github.com/sandeep-reddy-modugu/FreeRTOS",
       "language": "C",
       "stargazers_count": 0,
       "forks_count": 0,
@@ -250,7 +250,7 @@
     {
       "name": "Programming-Styles",
       "description": "This repo explains best ways to write and document code",
-      "html_url": "https://github.com/7997275647/Programming-Styles",
+      "html_url": "https://github.com/sandeep-reddy-modugu/Programming-Styles",
       "language": "JavaScript",
       "stargazers_count": 0,
       "forks_count": 0,
@@ -262,7 +262,7 @@
     {
       "name": "Cross-Platform-Application-Development-Qt",
       "description": "Cross Platform Application Development using Qt (C++)",
-      "html_url": "https://github.com/7997275647/Cross-Platform-Application-Development-Qt",
+      "html_url": "https://github.com/sandeep-reddy-modugu/Cross-Platform-Application-Development-Qt",
       "language": "CMake",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -274,7 +274,7 @@
     {
       "name": "pytest",
       "description": null,
-      "html_url": "https://github.com/7997275647/pytest",
+      "html_url": "https://github.com/sandeep-reddy-modugu/pytest",
       "language": "Python",
       "stargazers_count": 0,
       "forks_count": 0,
@@ -286,7 +286,7 @@
     {
       "name": "Machine_Learning",
       "description": "Basic Machine Learning Algorithms",
-      "html_url": "https://github.com/7997275647/Machine_Learning",
+      "html_url": "https://github.com/sandeep-reddy-modugu/Machine_Learning",
       "language": "Jupyter Notebook",
       "stargazers_count": 0,
       "forks_count": 0,
@@ -298,7 +298,7 @@
     {
       "name": "Parking_Assistance_STM32",
       "description": "Implementation on stm32",
-      "html_url": "https://github.com/7997275647/Parking_Assistance_STM32",
+      "html_url": "https://github.com/sandeep-reddy-modugu/Parking_Assistance_STM32",
       "language": null,
       "stargazers_count": 0,
       "forks_count": 0,
@@ -310,7 +310,7 @@
     {
       "name": "Personal_Portfolio",
       "description": "Designing of a personal portfolio website",
-      "html_url": "https://github.com/7997275647/Personal_Portfolio",
+      "html_url": "https://github.com/sandeep-reddy-modugu/Personal_Portfolio",
       "language": "HTML",
       "stargazers_count": 0,
       "forks_count": 0,
@@ -322,7 +322,7 @@
     {
       "name": "Stm32f407_Driver_Development",
       "description": null,
-      "html_url": "https://github.com/7997275647/Stm32f407_Driver_Development",
+      "html_url": "https://github.com/sandeep-reddy-modugu/Stm32f407_Driver_Development",
       "language": "C",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -334,7 +334,7 @@
     {
       "name": "Internship",
       "description": null,
-      "html_url": "https://github.com/7997275647/Internship",
+      "html_url": "https://github.com/sandeep-reddy-modugu/Internship",
       "language": "C",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -346,7 +346,7 @@
     {
       "name": "GoogleTest-Framework",
       "description": "GoogleTest Framework Setup for Stm32 Projects",
-      "html_url": "https://github.com/7997275647/GoogleTest-Framework",
+      "html_url": "https://github.com/sandeep-reddy-modugu/GoogleTest-Framework",
       "language": "C",
       "stargazers_count": 0,
       "forks_count": 0,
@@ -358,7 +358,7 @@
     {
       "name": "Smart-Gardening",
       "description": null,
-      "html_url": "https://github.com/7997275647/Smart-Gardening",
+      "html_url": "https://github.com/sandeep-reddy-modugu/Smart-Gardening",
       "language": "C++",
       "stargazers_count": 0,
       "forks_count": 0,
@@ -370,7 +370,7 @@
     {
       "name": "Parking-Assistance",
       "description": "Car parking assistance system using HCSR04 ultrasonic sensor. Designed using Arduino UNO R3 board.",
-      "html_url": "https://github.com/7997275647/Parking-Assistance",
+      "html_url": "https://github.com/sandeep-reddy-modugu/Parking-Assistance",
       "language": "C++",
       "stargazers_count": 0,
       "forks_count": 0,
@@ -385,7 +385,7 @@
       "id": "25157042929",
       "type": "PushEvent",
       "repo": {
-        "name": "7997275647/7997275647"
+        "name": "sandeep-reddy-modugu/sandeep-reddy-modugu"
       },
       "created_at": "2026-10-25T19:34:19Z"
     },
@@ -393,7 +393,7 @@
       "id": "25132848961",
       "type": "PushEvent",
       "repo": {
-        "name": "7997275647/Cpp_DesignPatterns_and_Basics"
+        "name": "sandeep-reddy-modugu/Cpp_DesignPatterns_and_Basics"
       },
       "created_at": "2026-10-25T14:04:39Z"
     },
@@ -401,7 +401,7 @@
       "id": "25151586779",
       "type": "PushEvent",
       "repo": {
-        "name": "7997275647/Cpp_DesignPatterns_and_Basics"
+        "name": "sandeep-reddy-modugu/Cpp_DesignPatterns_and_Basics"
       },
       "created_at": "2026-10-25T14:01:02Z"
     },
@@ -409,7 +409,7 @@
       "id": "25132102182",
       "type": "PushEvent",
       "repo": {
-        "name": "7997275647/Cpp_DesignPatterns_and_Basics"
+        "name": "sandeep-reddy-modugu/Cpp_DesignPatterns_and_Basics"
       },
       "created_at": "2026-10-25T13:54:08Z"
     },
@@ -417,7 +417,7 @@
       "id": "25052159111",
       "type": "CreateEvent",
       "repo": {
-        "name": "7997275647/IoT_Node"
+        "name": "sandeep-reddy-modugu/IoT_Node"
       },
       "created_at": "2026-10-24T13:52:36Z"
     },
@@ -425,7 +425,7 @@
       "id": "25029687506",
       "type": "CreateEvent",
       "repo": {
-        "name": "7997275647/IoT_Node"
+        "name": "sandeep-reddy-modugu/IoT_Node"
       },
       "created_at": "2026-10-24T13:49:32Z"
     },
@@ -433,7 +433,7 @@
       "id": "24295493632",
       "type": "PushEvent",
       "repo": {
-        "name": "7997275647/Industrial-IoT-Gateway"
+        "name": "sandeep-reddy-modugu/Industrial-IoT-Gateway"
       },
       "created_at": "2026-10-16T12:59:54Z"
     },
@@ -441,7 +441,7 @@
       "id": "24370072911",
       "type": "PushEvent",
       "repo": {
-        "name": "7997275647/CrossPlatform_IoT_Dashboard"
+        "name": "sandeep-reddy-modugu/CrossPlatform_IoT_Dashboard"
       },
       "created_at": "2026-10-16T12:18:14Z"
     },
@@ -449,7 +449,7 @@
       "id": "17387899499",
       "type": "PullRequestEvent",
       "repo": {
-        "name": "7997275647/CrossPlatform_IoT_Dashboard"
+        "name": "sandeep-reddy-modugu/CrossPlatform_IoT_Dashboard"
       },
       "created_at": "2026-10-16T12:18:12Z"
     },
@@ -457,7 +457,7 @@
       "id": "17387869615",
       "type": "PullRequestEvent",
       "repo": {
-        "name": "7997275647/CrossPlatform_IoT_Dashboard"
+        "name": "sandeep-reddy-modugu/CrossPlatform_IoT_Dashboard"
       },
       "created_at": "2026-10-16T12:17:41Z"
     },
@@ -465,7 +465,7 @@
       "id": "24347741191",
       "type": "PushEvent",
       "repo": {
-        "name": "7997275647/CrossPlatform_IoT_Dashboard"
+        "name": "sandeep-reddy-modugu/CrossPlatform_IoT_Dashboard"
       },
       "created_at": "2026-10-16T12:17:19Z"
     },
@@ -473,7 +473,7 @@
       "id": "24286369605",
       "type": "PushEvent",
       "repo": {
-        "name": "7997275647/CrossPlatform_IoT_Dashboard"
+        "name": "sandeep-reddy-modugu/CrossPlatform_IoT_Dashboard"
       },
       "created_at": "2026-10-16T11:31:32Z"
     },
@@ -481,7 +481,7 @@
       "id": "17216143467",
       "type": "WatchEvent",
       "repo": {
-        "name": "7997275647/Industrial-IoT-Gateway"
+        "name": "sandeep-reddy-modugu/Industrial-IoT-Gateway"
       },
       "created_at": "2026-10-14T15:39:00Z"
     },
@@ -489,7 +489,7 @@
       "id": "23965276947",
       "type": "PushEvent",
       "repo": {
-        "name": "7997275647/Industrial-IoT-Gateway"
+        "name": "sandeep-reddy-modugu/Industrial-IoT-Gateway"
       },
       "created_at": "2026-10-14T10:34:33Z"
     },
@@ -497,7 +497,7 @@
       "id": "23964848135",
       "type": "PushEvent",
       "repo": {
-        "name": "7997275647/Industrial-IoT-Gateway"
+        "name": "sandeep-reddy-modugu/Industrial-IoT-Gateway"
       },
       "created_at": "2026-10-14T10:28:39Z"
     },
@@ -505,7 +505,7 @@
       "id": "24040934102",
       "type": "PushEvent",
       "repo": {
-        "name": "7997275647/CrossPlatform_IoT_Dashboard"
+        "name": "sandeep-reddy-modugu/CrossPlatform_IoT_Dashboard"
       },
       "created_at": "2026-10-13T18:44:42Z"
     },
@@ -513,7 +513,7 @@
       "id": "17131028502",
       "type": "PullRequestEvent",
       "repo": {
-        "name": "7997275647/CrossPlatform_IoT_Dashboard"
+        "name": "sandeep-reddy-modugu/CrossPlatform_IoT_Dashboard"
       },
       "created_at": "2026-10-13T18:44:41Z"
     },
@@ -521,7 +521,7 @@
       "id": "24043099498",
       "type": "PushEvent",
       "repo": {
-        "name": "7997275647/CrossPlatform_IoT_Dashboard"
+        "name": "sandeep-reddy-modugu/CrossPlatform_IoT_Dashboard"
       },
       "created_at": "2026-10-13T18:43:27Z"
     },
@@ -529,7 +529,7 @@
       "id": "23902370911",
       "type": "PushEvent",
       "repo": {
-        "name": "7997275647/CrossPlatform_IoT_Dashboard"
+        "name": "sandeep-reddy-modugu/CrossPlatform_IoT_Dashboard"
       },
       "created_at": "2026-10-13T18:41:47Z"
     },
@@ -537,7 +537,7 @@
       "id": "24044062231",
       "type": "PushEvent",
       "repo": {
-        "name": "7997275647/CrossPlatform_IoT_Dashboard"
+        "name": "sandeep-reddy-modugu/CrossPlatform_IoT_Dashboard"
       },
       "created_at": "2026-10-13T18:39:09Z"
     },
@@ -545,7 +545,7 @@
       "id": "17130128981",
       "type": "PullRequestEvent",
       "repo": {
-        "name": "7997275647/CrossPlatform_IoT_Dashboard"
+        "name": "sandeep-reddy-modugu/CrossPlatform_IoT_Dashboard"
       },
       "created_at": "2026-10-13T18:33:58Z"
     },
@@ -553,7 +553,7 @@
       "id": "24040116552",
       "type": "PushEvent",
       "repo": {
-        "name": "7997275647/CrossPlatform_IoT_Dashboard"
+        "name": "sandeep-reddy-modugu/CrossPlatform_IoT_Dashboard"
       },
       "created_at": "2026-10-13T18:33:51Z"
     },
@@ -561,7 +561,7 @@
       "id": "24079960040",
       "type": "PushEvent",
       "repo": {
-        "name": "7997275647/CrossPlatform_IoT_Dashboard"
+        "name": "sandeep-reddy-modugu/CrossPlatform_IoT_Dashboard"
       },
       "created_at": "2026-10-13T18:25:22Z"
     },
@@ -569,7 +569,7 @@
       "id": "23895236886",
       "type": "PushEvent",
       "repo": {
-        "name": "7997275647/CrossPlatform_IoT_Dashboard"
+        "name": "sandeep-reddy-modugu/CrossPlatform_IoT_Dashboard"
       },
       "created_at": "2026-10-13T17:11:09Z"
     },
@@ -577,7 +577,7 @@
       "id": "23893738491",
       "type": "PushEvent",
       "repo": {
-        "name": "7997275647/CrossPlatform_IoT_Dashboard"
+        "name": "sandeep-reddy-modugu/CrossPlatform_IoT_Dashboard"
       },
       "created_at": "2026-10-13T16:58:35Z"
     },
@@ -585,7 +585,7 @@
       "id": "24072164731",
       "type": "CreateEvent",
       "repo": {
-        "name": "7997275647/CrossPlatform_IoT_Dashboard"
+        "name": "sandeep-reddy-modugu/CrossPlatform_IoT_Dashboard"
       },
       "created_at": "2026-10-13T16:47:54Z"
     },
@@ -593,7 +593,7 @@
       "id": "23801526678",
       "type": "PushEvent",
       "repo": {
-        "name": "7997275647/CrossPlatform_IoT_Dashboard"
+        "name": "sandeep-reddy-modugu/CrossPlatform_IoT_Dashboard"
       },
       "created_at": "2026-10-11T12:20:26Z"
     },
@@ -601,7 +601,7 @@
       "id": "16903215610",
       "type": "IssuesEvent",
       "repo": {
-        "name": "7997275647/Personal-Portfolio"
+        "name": "sandeep-reddy-modugu/Personal-Portfolio"
       },
       "created_at": "2026-10-10T16:01:38Z"
     },
@@ -609,7 +609,7 @@
       "id": "23761196076",
       "type": "PushEvent",
       "repo": {
-        "name": "7997275647/Personal-Portfolio"
+        "name": "sandeep-reddy-modugu/Personal-Portfolio"
       },
       "created_at": "2026-10-10T15:57:54Z"
     },
@@ -617,7 +617,7 @@
       "id": "23624356224",
       "type": "PushEvent",
       "repo": {
-        "name": "7997275647/CrossPlatform_IoT_Dashboard"
+        "name": "sandeep-reddy-modugu/CrossPlatform_IoT_Dashboard"
       },
       "created_at": "2026-10-10T11:45:03Z"
     },
@@ -625,7 +625,7 @@
       "id": "23629514772",
       "type": "PushEvent",
       "repo": {
-        "name": "7997275647/CrossPlatform_IoT_Dashboard"
+        "name": "sandeep-reddy-modugu/CrossPlatform_IoT_Dashboard"
       },
       "created_at": "2026-10-10T11:11:44Z"
     },
@@ -633,7 +633,7 @@
       "id": "16892786338",
       "type": "PullRequestReviewEvent",
       "repo": {
-        "name": "7997275647/CrossPlatform_IoT_Dashboard"
+        "name": "sandeep-reddy-modugu/CrossPlatform_IoT_Dashboard"
       },
       "created_at": "2026-10-10T11:09:48Z"
     },
@@ -641,7 +641,7 @@
       "id": "23743508438",
       "type": "CreateEvent",
       "repo": {
-        "name": "7997275647/CrossPlatform_IoT_Dashboard"
+        "name": "sandeep-reddy-modugu/CrossPlatform_IoT_Dashboard"
       },
       "created_at": "2026-10-10T11:01:02Z"
     },
@@ -649,7 +649,7 @@
       "id": "18174994734",
       "type": "PublicEvent",
       "repo": {
-        "name": "7997275647/Personal-Portfolio"
+        "name": "sandeep-reddy-modugu/Personal-Portfolio"
       },
       "created_at": "2025-05-05T18:51:37Z"
     }

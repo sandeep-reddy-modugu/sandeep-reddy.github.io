@@ -4,7 +4,7 @@ export const person = {
   role: "Embedded Software Engineer",
   email: "modugusandeepreddy2@gmail.com",
   location: "Augsburg, Germany",
-  github: "https://github.com/7997275647",
+  github: "https://github.com/sandeep-reddy-modugu",
   linkedin: "https://www.linkedin.com/in/sandeep-reddy-modugu-5278a3163/",
   description:
     "Embedded software engineer in Augsburg, Germany. I write C for STM32 and ARM Cortex-M boards, with a focus on motor control, real-time firmware and hardware-in-the-loop testing.",

@@ -138,7 +138,7 @@ The Pages workflow refreshes data daily and on production deployments.
 
 ### Existing GitHub Pages URL
 
-Target: <https://7997275647.github.io/sandeep-reddy.github.io/>
+Target: <https://sandeep-reddy-modugu.github.io/sandeep-reddy.github.io/>
 
 1. Commit and push the application to `main`, or merge the working branch into
    `main` after review.
@@ -155,7 +155,7 @@ deploy the source directory or the removed legacy HTML file. Deploy `out/`.
 To reproduce that build locally:
 
 ```powershell
-$env:NEXT_PUBLIC_SITE_URL = "https://7997275647.github.io"
+$env:NEXT_PUBLIC_SITE_URL = "https://sandeep-reddy-modugu.github.io"
 $env:NEXT_PUBLIC_BASE_PATH = "/sandeep-reddy.github.io"
 npm run build
 ```

@@ -1,13 +1,13 @@
 import { describe, expect, it } from "vitest";
 import { categories, caseStudies, experience } from "../../src/data/portfolio";
 import snapshotData from "../../src/data/github.json";
-import { filterProjects, getActivityDays, getFeaturedProjects, getRepositoryStats, snapshotSchema } from "../../src/lib/github";
+import { filterProjects, getActivityDays, getFeaturedProjects, getRepositoryStats, githubUser, snapshotSchema } from "../../src/lib/github";
 
 const snapshot = snapshotSchema.parse(snapshotData);
 
 describe("GitHub data and project curation", () => {
   it("validates the committed snapshot and user", () => {
-    expect(snapshot.profile.login).toBe("7997275647");
+    expect(snapshot.profile.login).toBe(githubUser);
     expect(snapshot.repositories.length).toBeGreaterThan(0);
     expect(Number.isNaN(Date.parse(snapshot.fetchedAt))).toBe(false);
   });
@@ -16,7 +16,7 @@ describe("GitHub data and project curation", () => {
     const projects = getFeaturedProjects(snapshot.repositories);
     expect(projects).toHaveLength(caseStudies.length);
     for (const project of projects) {
-      expect(project.repository.html_url).toBe(`https://github.com/7997275647/${project.slug}`);
+      expect(project.repository.html_url).toBe(`https://github.com/${githubUser}/${project.slug}`);
       expect(project.problem.length).toBeGreaterThan(30);
       expect(project.outcome.length).toBeGreaterThan(30);
       expect(project.boundary).toBeTruthy();
